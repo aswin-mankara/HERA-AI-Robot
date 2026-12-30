@@ -1,8 +1,10 @@
 # 🤖 HERA – AI Powered Robotic Assistant
 
-\<p align="center">   \<b>Intelligent Robotics | Embedded Systems | Artificial Intelligence\</b> \</p>
+**Intelligent Robotics | Embedded Systems | Artificial Intelligence**
 
 HERA is an AI-powered robotic assistant developed using ESP32 microcontrollers, embedded systems and intelligent voice interaction. The project combines robotics, facial expressions, touchscreen interaction and AI-based communication to create an interactive robotic platform.
+
+---
 
 ## 🚀 Project Overview
 
@@ -43,16 +45,16 @@ The two controllers are designed to communicate through UART.
 
 ## 🔧 Hardware Components
 
-| Component       | Description                     |
-| --------------- | ------------------------------- |
-| Main controller | ESP32-S3-WROOM-1                |
-| AI controller   | ESP32-WROOM-32                  |
-| Display         | 2.8-inch ST7789 SPI TFT         |
-| Touchscreen     | XPT2046                         |
-| Servos          | MG90S                           |
-| Distance sensor | Ultrasonic sensor               |
-| Communication   | UART                            |
-| Power           | Regulated external servo supply |
+| Component | Description |
+|---|---|
+| Main controller | ESP32-S3-WROOM-1 N16R8 |
+| AI controller | ESP32-WROOM-32 |
+| Display | 2.8-inch ST7789 SPI TFT |
+| Touchscreen | XPT2046 |
+| Servos | MG90S |
+| Distance sensor | Ultrasonic sensor |
+| Communication | UART |
+| Power | Regulated external servo supply |
 
 ## ✨ Project Features
 
@@ -87,16 +89,19 @@ HERA-AI-Robot/
 The Xiaozhi AI board and HERA controller are designed to communicate using UART at 115200 baud.
 
 | Xiaozhi AI Board | HERA Controller |
-| ---------------- | --------------- |
-| GPIO21 (TX)      | GPIO15 (RX)     |
-| GPIO22 (RX)      | GPIO16 (TX)     |
-| GND              | GND             |
+|---|---|
+| GPIO21 (TX) | GPIO15 (RX) |
+| GPIO22 (RX) | GPIO16 (TX) |
+| GND | GND |
 
-Communication uses 3.3V UART logic.
+**Communication settings:**
+- Baud rate: 115200
+- Logic voltage: 3.3V
+- Protocol: UART
 
 See [HERA UART Integration](HERA_UART_INTEGRATION.md) for integration details.
 
-**Note:** The current facial-expression sketch and the Xiaozhi UART integration are maintained as separate firmware components. The UART receiver still needs to be incorporated into the controller sketch before the two uploaded sketches can be treated as one fully integrated firmware build.
+**Integration note:** The current facial-expression sketch and the Xiaozhi UART integration are maintained as separate firmware components. The UART receiver still needs to be incorporated into the controller sketch before the two uploaded sketches can be treated as one fully integrated firmware build.
 
 ## 💻 Software and Development Tools
 
@@ -129,6 +134,7 @@ See [HERA UART Integration](HERA_UART_INTEGRATION.md) for integration details.
 **Aswin Mankara**
 
 Electronics and Communication Engineer
+
 Interested in Embedded Systems, Robotics, IoT and Artificial Intelligence.
 
 - GitHub: [@aswin-mankara](https://github.com/aswin-mankara)
@@ -136,6 +142,4 @@ Interested in Embedded Systems, Robotics, IoT and Artificial Intelligence.
 
 ---
 
-\<p align="center">
-&#x20; \<b>HERA – Building Intelligent Hardware Solutions 🚀\</b>
-\</p>
+**HERA – Building Intelligent Hardware Solutions 🚀**
