@@ -1,15 +1,8 @@
 # 🤖 HERA – AI Powered Robotic Assistant
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=HERA%20AI%20ROBOT&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Intelligent%20Robotics%20%7C%20Embedded%20Systems&descAlignY=65](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:243B55\&height=180\&section=header\&text=HERA%20AI%20ROBOT\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&desc=Intelligent%20Robotics%20%7C%20Embedded%20Systems\&descAlignY=65)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=HERA%20AI%20ROBOT&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Intelligent%20Robotics%20%7C%20Embedded%20Systems&descAlignY=65](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:243B55\&height=180\&section=header\&text=HERA%20AI%20ROBOT\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&desc=Intelligent%20Robotics%20%7C%20Embedded%20Systems\&descAlignY=65)" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Robotics-blue?style=for-the-badge](https://img.shields.io/badge/Project-Robotics-blue?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Controller-ESP32--S3-red?style=for-the-badge](https://img.shields.io/badge/Controller-ESP32--S3-red?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/AI-Voice%20Assistant-purple?style=for-the-badge](https://img.shields.io/badge/AI-Voice%20Assistant-purple?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)"/>
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Robotics-blue?style=for-the-badge](https://img.shields.io/badge/Project-Robotics-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Controller-ESP32--S3-red?style=for-the-badge](https://img.shields.io/badge/Controller-ESP32--S3-red?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/AI-Voice%20Assistant-purple?style=for-the-badge](https://img.shields.io/badge/AI-Voice%20Assistant-purple?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)"/> \</p>
 
 ## 🚀 Project Overview
 
@@ -148,4 +141,3 @@ Interested in Embedded Systems, Robotics, IoT and Artificial Intelligence.
 \<p align="center">
 &#x20; \<b>Building Intelligence Into Robotics. 🤖\</b>
 \</p>
-
