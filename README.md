@@ -1,150 +1,145 @@
 # 🤖 HERA – AI Powered Robotic Assistant
 
-![HERA Banner](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=HERA%20AI%20ROBOT&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Intelligent%20Robotics%20%7C%20Embedded%20Systems&descAlignY=65)
+**Intelligent Robotics | Embedded Systems | Artificial Intelligence**
 
-![Robotics](https://img.shields.io/badge/Project-Robotics-blue?style=for-the-badge)
-![ESP32](https://img.shields.io/badge/Controller-ESP32--S3-red?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Voice%20Assistant-purple?style=for-the-badge)
-![Development](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
+HERA is an AI-powered robotic assistant developed using ESP32 microcontrollers, embedded systems and intelligent voice interaction. The project combines robotics, facial expressions, touchscreen interaction and AI-based communication to create an interactive robotic platform.
+
+---
 
 ## 🚀 Project Overview
 
-HERA is an AI-powered robotic assistant designed to combine artificial intelligence, embedded systems and robotics.
+HERA uses two ESP32-based controllers:
 
-The project uses two ESP32 microcontrollers to separate AI voice-assistant functionality from robot hardware control.
+- **HERA Controller:** ESP32-S3 responsible for robot control, display, touchscreen, sensors and facial expressions.
+- **Xiaozhi AI Controller:** ESP32-WROOM-32 running the Xiaozhi AI firmware, providing AI assistant functionality.
 
-The system is designed to receive voice-based commands and communicate with the robotic controller through UART.
-
-## 🎯 Project Objectives
-
-- Develop an intelligent voice-controlled robotic assistant.
-- Integrate AI with embedded hardware.
-- Establish communication between two ESP32 boards.
-- Implement robotic movement and servo control.
-- Integrate touchscreen interaction and sensor monitoring.
-- Build an expandable robotics platform.
+The two controllers are designed to communicate through UART.
 
 ## 🧠 System Architecture
 
-| Module | Hardware | Responsibility |
-|---|---|---|
-| AI Assistant | ESP32-WROOM-32 | Xiaozhi AI voice assistant |
-| Robot Controller | ESP32-S3-WROOM-1 N16R8 | Robot hardware management |
-| Communication | UART | Transfer commands between boards |
-| Display | ST7789 TFT | Visual interface |
-| Touch Input | XPT2046 | Touchscreen interaction |
-| Distance Sensing | Ultrasonic | Obstacle detection |
-| Actuation | MG90S servos | Robotic movement |
+```text
+          User Voice / Interaction
+                    |
+                    v
+          +-------------------+
+          |  Xiaozhi AI Board |
+          |  ESP32-WROOM-32   |
+          |  AI Assistant     |
+          +-------------------+
+                    |
+                 UART
+                    |
+                    v
+          +-------------------+
+          |  HERA Controller  |
+          |  ESP32-S3         |
+          +-------------------+
+                    |
+          +---------+---------+
+          |         |         |
+          v         v         v
+        TFT      Servos    Sensors
+      Display   Facial    Ultrasonic
+     Touchscreen Motion
+```
 
 ## 🔧 Hardware Components
 
-- ESP32-WROOM-32
-- ESP32-S3-WROOM-1 N16R8
-- 2.8-inch ST7789 SPI TFT display
-- XPT2046 touchscreen
-- Ultrasonic distance sensor
-- MG90S servo motors
-- Power supply and connecting wires
+| Component | Description |
+|---|---|
+| Main controller | ESP32-S3-WROOM-1 N16R8 |
+| AI controller | ESP32-WROOM-32 |
+| Display | 2.8-inch ST7789 SPI TFT |
+| Touchscreen | XPT2046 |
+| Servos | MG90S |
+| Distance sensor | Ultrasonic sensor |
+| Communication | UART |
+| Power | Regulated external servo supply |
 
-## 💻 Technologies Used
+## ✨ Project Features
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-Embedded-green?style=for-the-badge)
+- AI-powered voice assistant integration.
+- Interactive robotic facial expressions.
+- TFT display interface.
+- Touchscreen interaction.
+- Servo-based facial movements.
+- Ultrasonic distance sensing.
+- UART communication between ESP32 controllers.
+- Expandable embedded robotics architecture.
 
-- ESP-IDF
-- UART Communication
-- SPI Communication
-- Embedded C/C++
-- AI Voice Assistant Integration
-
-## 🔌 Communication Architecture
-
-```text
-          USER VOICE COMMAND
-                  |
-                  v
-          ESP32-WROOM-32
-             Xiaozhi AI
-                  |
-              UART TX/RX
-                  |
-                  v
-          ESP32-S3-WROOM-1
-           HERA Controller
-                  |
-          +-------+-------+
-          |       |       |
-         TFT   Ultrasonic Servos
-       Display    Sensor    |
-                            v
-                       ROBOT ACTION
-```
-
-## 📂 Project Structure
+## 📂 Repository Structure
 
 ```text
 HERA-AI-Robot/
 │
-├── README.md
+├── facial_express/
+│   └── facial_express/
+│       └── facial_express.ino
 │
-├── AI-Assistant/
-│   └── Xiaozhi-Firmware/
+├── xiaozhi-esp32-main/
+│   └── Xiaozhi AI firmware source
 │
-├── HERA-Controller/
-│   └── ESP32-S3-Firmware/
+├── HERA_UART_INTEGRATION.md
 │
-├── Hardware/
-│   ├── Circuit-Diagram/
-│   ├── Pin-Configuration/
-│   └── Components/
-│
-├── Documentation/
-├── Images/
-└── Videos/
+└── README.md
 ```
 
-## ⚙️ Development Progress
+## 🔌 UART Communication
 
-- [x] ESP32 AI assistant board setup
-- [x] ESP32-S3 controller initialization
-- [x] TFT display initialization
-- [x] Touchscreen initialization
-- [x] Ultrasonic sensor initialization
-- [ ] Complete UART command integration
-- [ ] Complete servo PWM integration
-- [ ] Full robotic movement control
-- [ ] Complete AI-to-robot interaction testing
+The Xiaozhi AI board and HERA controller are designed to communicate using UART at 115200 baud.
 
-## 📸 Project Gallery
+| Xiaozhi AI Board | HERA Controller |
+|---|---|
+| GPIO21 (TX) | GPIO15 (RX) |
+| GPIO22 (RX) | GPIO16 (TX) |
+| GND | GND |
 
-Project photographs, circuit diagrams and demonstration videos will be added here as development progresses.
+**Communication settings:**
+- Baud rate: 115200
+- Logic voltage: 3.3V
+- Protocol: UART
 
-## 🔮 Future Improvements
+See [HERA UART Integration](HERA_UART_INTEGRATION.md) for integration details.
 
-- Advanced voice-controlled movement.
-- Intelligent obstacle avoidance.
-- Improved human-robot interaction.
-- Gesture recognition.
-- Additional sensors and robotic capabilities.
+**Integration note:** The current facial-expression sketch and the Xiaozhi UART integration are maintained as separate firmware components. The UART receiver still needs to be incorporated into the controller sketch before the two uploaded sketches can be treated as one fully integrated firmware build.
+
+## 💻 Software and Development Tools
+
+- Arduino IDE
+- ESP-IDF 6.1
+- C / C++
+- ESP32 Arduino Framework
+- Git and GitHub
+
+## 🛠️ Development Status
+
+- [x] HERA facial-expression controller source uploaded.
+- [x] Xiaozhi AI firmware source uploaded.
+- [x] UART integration patch uploaded.
+- [ ] Complete UART receiver integration in HERA controller.
+- [ ] Full system testing.
+- [ ] Project demonstration video.
+- [ ] Hardware wiring documentation and photographs.
+
+## 🎯 Future Improvements
+
+- Advanced AI-based conversations.
+- More expressive facial animations.
+- Autonomous movement.
+- Improved sensor integration.
+- Expanded robotic interaction capabilities.
 
 ## 👨‍💻 Developer
 
 **Aswin Mankara**
 
-Electronics & Communication Engineer
+Electronics and Communication Engineer
 
 Interested in Embedded Systems, Robotics, IoT and Artificial Intelligence.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aswin--Mankara-black?style=for-the-badge&logo=github)](https://github.com/aswin-mankara)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aswin-mankara-334146275/)
+- GitHub: [@aswin-mankara](https://github.com/aswin-mankara)
+- LinkedIn: [Aswin Mankara](https://www.linkedin.com/in/aswin-mankara-334146275/)
 
 ---
 
-### 💡 Building Intelligence Into Robotics. 🤖
-
-*Thanks for visiting my project!*
+**HERA – Building Intelligent Hardware Solutions 🚀**
