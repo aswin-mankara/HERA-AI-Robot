@@ -3,3 +3,35 @@
 @media(max-width:900px){.nav{padding:0 5vw}.menu{display:block}nav{display:none;position:absolute;top:77px;left:0;right:0;padding:25px;background:#07101f;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.section{padding:85px 7vw}.hero{grid-template-columns:1fr;padding-top:70px}.hero-visual{height:520px}.section-heading,.section-title-row{display:block}.section-heading p,.section-title-row p{margin-top:25px}.architecture{grid-template-columns:1fr;gap:22px}.connection{padding:10px}.connection-line{width:2px;height:55px;margin:0 auto 12px;background:linear-gradient(#35d9ff33,var(--cyan),#35d9ff33)}.connection-line span{top:0;left:-4px;animation:flowVertical 2s linear infinite}.feature-grid{grid-template-columns:repeat(2,1fr)}@keyframes flowVertical{to{top:100%}}}
 @media(max-width:560px){.hero h1{font-size:52px}.hero-visual{transform:scale(.86);margin:-20px -35px;height:470px}.hero-meta{flex-direction:column;gap:12px}.feature-grid,.stat-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding-left:0}.stat:last-child{border:0}footer{gap:15px;flex-wrap:wrap}footer span{order:3;width:100%}.section{padding:75px 6vw}.architecture{padding:18px}.robot-card{transform:scale(.92)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Interactive HERA face */
+.face{--look-x:0px;--look-y:0px;transition:background .35s ease,border-radius .35s ease;position:relative}
+.eye{position:relative;display:grid;place-items:center;overflow:hidden;transform-origin:center}
+.pupil{width:10px;height:13px;border-radius:50%;background:#dff8ff;opacity:.95;transform:translate(var(--look-x),var(--look-y));transition:transform .16s ease}
+.brow{transition:transform .3s ease,top .3s ease}
+.smile{transition:all .3s ease}
+.face[data-expression="curious"] .brow-left{transform:rotate(-25deg) translateY(-5px)}
+.face[data-expression="curious"] .brow-right{transform:rotate(8deg) translateY(3px)}
+.face[data-expression="curious"] .smile{width:24px;height:12px;border-bottom-width:4px;transform:translateY(2px) rotate(-8deg)}
+.face[data-expression="sleepy"] .eye{height:13px;border-radius:0 0 50% 50%;background:#087dfb;box-shadow:0 0 12px #168bff}
+.face[data-expression="sleepy"] .pupil{opacity:0}
+.face[data-expression="sleepy"] .brow{top:52px;opacity:.65}
+.face[data-expression="sleepy"] .smile{width:28px;height:8px;border-bottom-width:3px}
+.face[data-expression="surprised"] .eye{height:51px;width:36px}
+.face[data-expression="surprised"] .smile{width:22px;height:25px;border:4px solid #087dfb;border-radius:50%;background:#087dfb18}
+.face[data-expression="surprised"] .brow-left{transform:translateY(-10px) rotate(-4deg)}
+.face[data-expression="surprised"] .brow-right{transform:translateY(-10px) rotate(4deg)}
+.face.speaking .smile{opacity:0}
+.mouth-wave{display:none;width:44px;height:18px;border-radius:50%;background:repeating-linear-gradient(90deg,#087dfb 0 4px,transparent 4px 8px);mask-image:linear-gradient(#000,#000);opacity:.9}
+.face.speaking .mouth-wave{display:block;animation:mouthTalk .22s ease-in-out infinite alternate}
+.face.speaking[data-expression="surprised"] .smile{opacity:0}
+.face-controls{width:100%;margin-top:auto;padding:0 14px 15px;display:grid;gap:8px;z-index:2}
+.control-label{font:8px var(--mono);letter-spacing:.13em;color:#8da4bd;text-align:center}
+.expression-buttons{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}
+.expression-btn,.speak-btn{border:1px solid #35d9ff35;background:#0b1b30;color:#a9c3dc;border-radius:4px;padding:7px 9px;font:9px var(--mono);cursor:pointer;transition:.2s}
+.expression-btn:hover,.expression-btn.active,.speak-btn:hover{border-color:var(--cyan);color:var(--cyan);background:#10304a;box-shadow:0 0 14px #35d9ff18}
+.expression-btn:focus-visible,.speak-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.speak-btn{justify-self:center;padding:8px 12px}
+@keyframes mouthTalk{from{transform:scaleY(.45) scaleX(.8)}to{transform:scaleY(1.15) scaleX(1.08)}}
+@media(max-width:560px){.face-controls{padding-inline:8px}.expression-btn{padding:7px 8px;font-size:8px}.robot-card{height:500px}}
+@media(prefers-reduced-motion:reduce){.pupil,.face,.brow,.smile{transition:none}.face.speaking .mouth-wave{animation:none}}
